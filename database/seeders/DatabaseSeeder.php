@@ -250,5 +250,7 @@ Staff: prep stations and triage updates."],
                 ]
             );
         }
+
+        $this->call(BusinessOpsSeeder::class);
     }
 }
